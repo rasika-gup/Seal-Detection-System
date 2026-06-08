@@ -1,0 +1,15 @@
+ultralytics
+torch
+torchvision
+opencv-python-headless
+numpy
+Pillow
+
+streamlit
+
+pandas
+openpyxl
+
+fastapi
+uvicorn[standard]
+python-multipart
