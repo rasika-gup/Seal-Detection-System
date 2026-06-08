@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+streamlit_env/
+venv/
+
+# VS Code
+.vscode/
+
+# Excel outputs
+*.xlsx
+
+# Images
+outputs/
+
+# System
+.DS_Store
+Thumbs.db
